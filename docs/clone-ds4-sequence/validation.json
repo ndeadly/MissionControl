@@ -1,0 +1,36 @@
+{
+  "tested_date": "2026-12-02",
+  "patch_sha256": "f6fcfc44ad53ea065c6413e9d1ed366d5e34abc73b1a19dac11f32addac5e112",
+  "local_emulation": {
+    "passed": true,
+    "scenarios": 93,
+    "limits": "AArch64 callback execution with external L2CAP/security APIs stubbed."
+  },
+  "live_hardware": {
+    "patch_records_verified": 15,
+    "control_configuration_completed_before_interrupt_request": true,
+    "hid_channels": [
+      {
+        "psm": "0x11",
+        "request_seconds": 36.685,
+        "response_seconds": 36.783,
+        "local_cid": "0x43",
+        "result": 0
+      },
+      {
+        "psm": "0x13",
+        "request_seconds": 37.284,
+        "response_seconds": 37.377,
+        "local_cid": "0x44",
+        "result": 0
+      }
+    ],
+    "input_reports_captured": 3,
+    "debugger_detached": true,
+    "user_confirmed_pairing": true,
+    "user_confirmed_remaining_game_issue_resolved_by_console_input_setup": true,
+    "console_model_or_exact_setting_used": "not recorded",
+    "genuine_controller_final_hardware_regression": "not recorded"
+  },
+  "trace_limit": "Hardware breakpoints briefly pause execution; recorded times are not latency measurements."
+}

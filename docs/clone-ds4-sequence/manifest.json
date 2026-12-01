@@ -1,0 +1,101 @@
+{
+  "bluetooth_build_id": "064521C83399E09105D9A190688BF8B8C2C7F17C",
+  "target_address": "8C:41:F2:FC:28:BA",
+  "source_text_sha256": "ec936e7a27b913dd5aa2cba031576d23c508c254fc670cf960daace1fe224f25",
+  "experimental": true,
+  "records": [
+    {
+      "offset": 878116,
+      "label": "control_configured_part_10",
+      "before": "000000000000000000000000",
+      "after": "e20317aa1301001426070014"
+    },
+    {
+      "offset": 879060,
+      "label": "control_configured_part_7",
+      "before": "000000000000000000000000",
+      "after": "81c70054e95240781e050014"
+    },
+    {
+      "offset": 879216,
+      "label": "security_hook",
+      "before": "c1010054",
+      "after": "27fc0014"
+    },
+    {
+      "offset": 881716,
+      "label": "control_configured_part_4",
+      "before": "000000000000000000000000",
+      "after": "e92e407969740035aa000014"
+    },
+    {
+      "offset": 882404,
+      "label": "control_configured_part_5",
+      "before": "000000000000000000000000",
+      "after": "e91240b88b318852ee000014"
+    },
+    {
+      "offset": 882564,
+      "label": "config_ind_hook",
+      "before": "e8460039",
+      "after": "6af80094"
+    },
+    {
+      "offset": 882836,
+      "label": "config_cfm_hook",
+      "before": "e8120138",
+      "after": "26f80094"
+    },
+    {
+      "offset": 883364,
+      "label": "control_configured_part_6",
+      "before": "000000000000000000000000",
+      "after": "4b9ebf723f010b6bcafbff17"
+    },
+    {
+      "offset": 884308,
+      "label": "control_configured_part_8",
+      "before": "000000000000000000000000",
+      "after": "0b4597523f010b6b06000014"
+    },
+    {
+      "offset": 884340,
+      "label": "control_configured_part_9",
+      "before": "000000000000000000000000",
+      "after": "81220054f40316aaeaf9ff17"
+    },
+    {
+      "offset": 885444,
+      "label": "control_configured_part_11",
+      "before": "0000000000000000",
+      "after": "0a421bd5c0035fd6"
+    },
+    {
+      "offset": 1136364,
+      "label": "defer_interrupt_part_1",
+      "before": "000000000000000000000000",
+      "after": "1f190071209ce054ed04ff17"
+    },
+    {
+      "offset": 1136940,
+      "label": "control_configured",
+      "before": "0000000000000000000000000000000000000000",
+      "after": "e84600390a423bd5090900123f1d00713c000014"
+    },
+    {
+      "offset": 1137196,
+      "label": "control_configured_part_3",
+      "before": "0000000000000000000000000000000000000000",
+      "after": "c144e154e94240393f1900716144e1547e06ff17"
+    },
+    {
+      "offset": 1137420,
+      "label": "defer_interrupt",
+      "before": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "after": "e17ce054481040b889318852499ebf721f01096ba17ae05448504078094597521f01096b217ae0544844403908051f12ecfeff17"
+    }
+  ],
+  "patch_sha256": "f6fcfc44ad53ea065c6413e9d1ed366d5e34abc73b1a19dac11f32addac5e112",
+  "patch_path": "../../exefs_patches/clone_ds4_sequence/064521C83399E09105D9A190688BF8B8C2C7F17C.ips",
+  "offset_basis": "loaded Bluetooth text base; IPS32 records add 0x100"
+}
